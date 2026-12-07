@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ponvasanth S — Gen AI, Agentic AI &amp; Advanced RAG Developer</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="min-h-screen antialiased selection:bg-emerald-500/20 selection:text-emerald-300">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-3 focus:py-1.5 focus:rounded focus:bg-emerald-600 focus:text-white text-sm">
+    Skip to content
+  </a>
+
+  <!-- Top Navigation (No light/dark toggle) -->
+  <header class="sticky top-0 z-30 backdrop-blur-md hairline-b" style="background-color: rgba(13, 16, 14, 0.88);">
+    <div class="max-w-[700px] mx-auto px-5 sm:px-6 h-14 flex items-center justify-between gap-3">
+      <button id="brand-home-btn" type="button" class="font-mono-code text-sm font-medium tracking-tight text-primary hover:text-accent transition-colors flex items-center gap-1.5 whitespace-nowrap">
+        <span>~/ponvasanth</span><span class="cursor-blink" aria-hidden="true"></span>
+      </button>
+
+      <nav class="flex items-center gap-5 sm:gap-6 text-sm font-mono-code" aria-label="Primary Navigation">
+        <button type="button" data-nav="work" class="nav-link whitespace-nowrap">work</button>
+        <button type="button" data-nav="credentials" class="nav-link whitespace-nowrap">credentials</button>
+        <button type="button" data-nav="ai" class="nav-link whitespace-nowrap">ai</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN PORTFOLIO CONTENT -->
+  <main id="main-content" class="max-w-[700px] mx-auto px-5 sm:px-6 pt-12 sm:pt-16 pb-20">
+    <!-- HOME VIEW -->
+    <div id="view-home" class="space-y-16">
+      <!-- HERO WITH CARTOON + REAL PORTRAIT SWITCHER -->
+      <section aria-label="Introduction" class="space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-5">
+          <div class="flex flex-col items-start sm:items-center gap-1.5 shrink-0">
+            <button id="avatar-switch-btn" type="button" class="avatar-frame rounded-xl overflow-hidden w-20 h-20 sm:w-24 sm:h-24 focus:outline-none" title="Click to switch between cartoon avatar and real photo">
+              <img id="hero-avatar-img" src="assets/ponvasanth-cartoon.png" alt="Ponvasanth S portrait" class="w-full h-full object-cover object-top" />
+            </button>
+            <button id="avatar-label-btn" type="button" class="font-mono-code text-[11px] text-muted hover:text-accent transition-colors">
+              [switch to photo]
+            </button>
+          </div>
+
+          <div class="space-y-2 flex-1">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight text-primary">
+                Ponvasanth S
+              </h1>
+              <span class="inline-flex items-center gap-2 font-mono-code text-xs text-secondary px-2.5 py-1 rounded-full border" style="border-color: var(--border); background-color: var(--bg-elevated);">
+                <span class="status-dot" aria-hidden="true"></span>
+                Chennai, Tamil Nadu
+              </span>
+            </div>
+
+            <p class="text-base sm:text-[17px] text-primary leading-relaxed font-normal">
+              Gen AI, Agentic AI &amp; Advanced RAG Developer — building autonomous workflows with smart logic over raw syntax.
+            </p>
+          </div>
+        </div>
+
+        <p class="text-sm sm:text-[15px] text-secondary leading-relaxed">
+          M.Sc. Data Science student at <span class="text-primary">Bishop Heber College</span> and B.Sc. Information Technology graduate focused on the intersection of data analytics, business logic, and Generative AI architecture. Hands-on training in Salesforce Administration, with practical experience in RAG pipelines, multi-agent automation, prompt engineering frameworks, frontend development, and data analytics from real-world internship projects. Seeking high-leverage roles and internships in <span class="text-primary">GenAI, Automation, Salesforce, or Data Analyst</span> domains.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-2.5 pt-1 text-sm">
+          <a href="mailto:vasann2005@gmail.com" class="underline-link font-medium">
+            Email me about what you're building
+          </a>
+          <button id="copy-email-hero-btn" type="button" class="font-mono-code text-xs text-secondary hover:text-primary transition-colors">
+            [copy vasann2005@gmail.com]
+          </button>
+          <button id="jump-work-btn" type="button" class="underline-link text-secondary">
+            See what I've shipped ↓
+          </button>
+        </div>
+      </section>
+
+      <!-- ~/now -->
+      <section id="now" class="space-y-3.5 pt-8 hairline-t">
+        <div class="flex items-baseline justify-between gap-3">
+          <h2 class="font-mono-code text-sm font-medium text-accent">~/now</h2>
+          <span class="font-mono-code text-xs text-muted">Updated December 2026</span>
+        </div>
+        <p class="text-sm sm:text-[15px] text-secondary leading-relaxed">
+          Building <span class="text-primary">Smart Junction Digital Twin</span> for SIH 2026 — a live, closed-loop SUMO and TraCI simulation of Chennai's T Nagar junction powered by a 94.74%-accuracy congestion predictor — alongside <span class="text-primary">Longplay</span>, a serverless peer-to-peer WebRTC watch-party platform. Pursuing my M.Sc. in Data Science at Bishop Heber College (Tiruchirappalli) while shipping proof-of-work systems across GenAI, Agentic Automation, Salesforce Administration, and Data Analytics.
+        </p>
+      </section>
+
+      <!-- ~/work -->
+      <section id="work" class="space-y-6 pt-8 hairline-t">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <h2 class="font-mono-code text-sm font-medium text-accent">~/work</h2>
+          <div class="flex flex-wrap items-center gap-1.5 font-mono-code text-xs">
+            <button type="button" data-filter="all" class="filter-pill active px-2.5 py-1 rounded">all (10)</button>
+            <button type="button" data-filter="genai" class="filter-pill px-2.5 py-1 rounded">ai &amp; agents (6)</button>
+            <button type="button" data-filter="fullstack" class="filter-pill px-2.5 py-1 rounded">full stack (8)</button>
+            <button type="button" data-filter="inprogress" class="filter-pill px-2.5 py-1 rounded">in progress (2)</button>
+            <button id="toggle-all-details-btn" type="button" class="ml-1 text-muted hover:text-primary px-2 py-1 transition-colors" title="Expand or collapse all engineering bullets">
+              expand all
+            </button>
+          </div>
+        </div>
+
+        <div id="featured-projects-list" class="space-y-7"></div>
+
+        <div id="smaller-things-wrapper" class="pt-4 space-y-3.5">
+          <h3 class="font-mono-code text-xs uppercase tracking-wider text-muted">smaller things</h3>
+          <div id="smaller-projects-list" class="space-y-4"></div>
+        </div>
+      </section>
+
+      <!-- ~/skills -->
+      <section id="skills" class="space-y-5 pt-8 hairline-t">
+        <h2 class="font-mono-code text-sm font-medium text-accent">~/skills</h2>
+        <div class="space-y-4 text-sm">
+          <div class="grid grid-cols-1 sm:grid-cols-[185px_1fr] gap-1.5 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-0.5">generative_ai &amp; agents</div>
+            <div class="space-y-1.5 text-secondary">
+              <p><span class="text-primary font-medium">Prompt Engineering</span> — custom frameworks for controlling complex LLM behavior</p>
+              <p><span class="text-primary font-medium">RAG Development</span> — vector search pipelines with ChromaDB / Pinecone to connect enterprise data with LLMs</p>
+              <p><span class="text-primary font-medium">Agentic AI &amp; Automation</span> — multi-agent workflows using LangGraph / CrewAI logic for planning, decision-making, and execution</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[185px_1fr] gap-1.5 sm:gap-4 pt-3 hairline-t">
+            <div class="font-mono-code text-xs text-muted pt-0.5">salesforce_admin</div>
+            <div class="text-secondary">
+              CRM Objects, Profiles, Roles, Permission Sets, Workflows, Validation Rules, Reports &amp; Dashboards
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[185px_1fr] gap-1.5 sm:gap-4 pt-3 hairline-t">
+            <div class="font-mono-code text-xs text-muted pt-0.5">data_analytics (basic)</div>
+            <div class="text-secondary">
+              Data Cleaning &amp; Wrangling, Exploratory Data Analysis (EDA), Data Visualization, Dashboard Creation, Descriptive Statistical Analysis, Excel Analytics (VLOOKUP, Pivot Tables, Conditional Formatting)
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[185px_1fr] gap-1.5 sm:gap-4 pt-3 hairline-t">
+            <div class="font-mono-code text-xs text-muted pt-0.5">languages</div>
+            <div class="font-mono-code text-xs text-primary flex flex-wrap gap-2">
+              <span class="px-2 py-0.5 rounded border" style="border-color: var(--border); background: var(--badge-bg);">Python</span>
+              <span class="px-2 py-0.5 rounded border" style="border-color: var(--border); background: var(--badge-bg);">Java (Basic)</span>
+              <span class="px-2 py-0.5 rounded border" style="border-color: var(--border); background: var(--badge-bg);">JavaScript</span>
+              <span class="px-2 py-0.5 rounded border" style="border-color: var(--border); background: var(--badge-bg);">TypeScript</span>
+              <span class="px-2 py-0.5 rounded border" style="border-color: var(--border); background: var(--badge-bg);">HTML5</span>
+              <span class="px-2 py-0.5 rounded border" style="border-color: var(--border); background: var(--badge-bg);">CSS3</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ~/education -->
+      <section id="credentials" class="space-y-5 pt-8 hairline-t">
+        <h2 class="font-mono-code text-sm font-medium text-accent">~/education</h2>
+        <div class="space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2026 – 2028 (Exp.)</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">M.Sc. Data Science</div>
+              <div class="text-sm text-secondary">Bishop Heber College (Autonomous), Tiruchirappalli — NAAC A++ Accredited, NIRF Rank 46</div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2023 – 2026</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">B.Sc. Information Technology</div>
+              <div class="text-sm text-secondary">Sadakathullah Appa College, Palayamkottai — CGPA: 7.7 | Merit Scholarship Recipient</div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2023</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">Class XII – Tamil Nadu State Board</div>
+              <div class="text-sm text-secondary">Score: 78% | English Medium | Scholarship Recipient</div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2021</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">Class X – Tamil Nadu State Board</div>
+              <div class="text-sm text-secondary">Promoted during COVID Academic Year</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ~/hackathons -->
+      <section id="hackathons" class="space-y-5 pt-8 hairline-t">
+        <h2 class="font-mono-code text-sm font-medium text-accent">~/hackathons</h2>
+        <div class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2026 · 4th Place</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">DataHack 2026</div>
+              <p class="text-sm text-secondary">Secured 4th place for project <span class="text-primary">Kural Seyali</span> (WhatsApp Voice-to-Job-Card Converter).</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">Nov 2026</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">OSCode AI Prompt Battle 2.0</div>
+              <p class="text-sm text-secondary">Organised by CommunityX by OSCode (15 Nov 2026); built the <span class="text-primary">BloodLink</span> landing page, plus <span class="text-primary">FoodBridge</span> in 5 hours.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2026</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">The Great Indian AI Internship Challenge — Gnani.ai</div>
+              <p class="text-sm text-secondary">Participated in the challenge conducted by Gnani.ai, building with Gnani AI's <span class="text-primary">Prisma</span> and <span class="text-primary">Timbre</span> models.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2026</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">24 Degree Shift Hackathon</div>
+              <p class="text-sm text-secondary">Conducted by Gateways Student &amp; Christ University; built <span class="text-primary">Crisis Command — Multi-Agent Emergency Response</span>.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2026</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">iQOO Hackathon — Chennai Builders</div>
+              <p class="text-sm text-secondary">Participated in the iQOO Chennai Builders hackathon.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2026</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">Codex × GeeksforGeeks Workshop</div>
+              <p class="text-sm text-secondary">Inaugurated with OpenAI Codex &amp; GeeksforGeeks; submitted updated legacy shop-orders codebase (<a href="https://github.com/VasanthTokens/shopledger-legacy-workshop" target="_blank" rel="noopener noreferrer" class="underline-link">shopledger-legacy-workshop</a>).</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2026</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">ViCodathon 2026</div>
+              <p class="text-sm text-secondary">Participation, India's AI Vibe Coding Hackathon by AB Talks; built Kai Voss, the Autonomous AI Creator agent, within a 48-hour build window.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2026</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">DECODE SIH 2026</div>
+              <p class="text-sm text-secondary">Participation, organized by OSCode (in collaboration with SwytchCode, Codemate.ai, StartupEd, Lyzr, Google for Developers, MLH, n8n, Render, Tavily).</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">Aug 2026</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">Heber Hackathon 2026–27</div>
+              <p class="text-sm text-secondary">Participation, Team 'Hasta la Data Siempre!', Bishop Heber College (Autonomous), Tiruchirappalli.</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-[155px_1fr] gap-1 sm:gap-4">
+            <div class="font-mono-code text-xs text-muted pt-1">2026</div>
+            <div>
+              <div class="text-sm sm:text-[15px] font-medium text-primary">Go Healthy with Taiwan 2026</div>
+              <p class="text-sm text-secondary">Submitted a healthcare-innovation campaign project proposal (with teammate); result pending official evaluation.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ~/certifications -->
+      <section id="certifications" class="space-y-4 pt-8 hairline-t">
+        <div class="flex items-baseline justify-between gap-2">
+          <h2 class="font-mono-code text-sm font-medium text-accent">~/certifications</h2>
+          <span class="font-mono-code text-xs text-muted">click credential ID to copy</span>
+        </div>
+        <ul id="certifications-list" class="divide-y" style="border-color: var(--border);"></ul>
+      </section>
+
+      <!-- ~/offline (Achievements, Awards, Sports & Real Photo) -->
+      <section id="offline" class="space-y-5 pt-8 hairline-t">
+        <h2 class="font-mono-code text-sm font-medium text-accent">~/offline</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-[150px_1fr] gap-5 items-start">
+          <div class="rounded-lg overflow-hidden border" style="border-color: var(--border-strong); background-color: var(--bg-elevated);">
+            <img src="assets/ponvasanth-photo.jpg" alt="Ponvasanth S" class="w-full h-44 sm:h-40 object-cover object-top" />
+          </div>
+
+          <div class="space-y-3.5">
+            <p class="text-sm sm:text-[15px] text-secondary leading-relaxed">
+              Beyond code, I've represented district, state, and university levels in <span class="text-primary">Tennis</span> tournaments and am recognized as an active university sports player across multiple inter-college and state-level competitions — building consistent leadership, discipline, teamwork, and time management alongside academics.
+            </p>
+            <div class="space-y-2">
+              <div class="font-mono-code text-xs uppercase tracking-wider text-muted">recognition &amp; competitions</div>
+              <ul class="space-y-2 text-sm text-secondary">
+                <li class="flex gap-2.5">
+                  <span class="font-mono-code text-accent select-none">›</span>
+                  <span>Secured <span class="text-primary">4th Place</span> at <span class="text-primary">DataHack 2026</span> for project <span class="text-primary">Kural Seyali</span>.</span>
+                </li>
+                <li class="flex gap-2.5">
+                  <span class="font-mono-code text-accent select-none">›</span>
+                  <span>Presented an innovative startup idea titled <span class="text-primary">'Trust Pay'</span> at the Intra-College Start-Up Idea Competition organized by the Institution's Innovation Council (IIC), Sadakathullah Appa College.</span>
+                </li>
+                <li class="flex gap-2.5">
+                  <span class="font-mono-code text-accent select-none">›</span>
+                  <span>Participated in the <span class="text-primary">'Bug Squeezers'</span> event at the State Level Inter-Collegiate Tech Meet ICAPO-2023, Dept. of Computer Applications, St. Xavier's College.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- /AI VIEW ("How I use AI" editorial page matching alamedinsabit.me/ai) -->
+    <article id="view-ai" class="hidden space-y-10 max-w-[620px]">
+      <header class="space-y-3">
+        <h1 class="font-mono-code text-3xl sm:text-4xl font-semibold tracking-tight text-primary">
+          How I use AI
+        </h1>
+        <p class="font-editorial text-base sm:text-[17px] text-secondary leading-relaxed">
+          What I hand to models, what I keep, and the rule that shows up in everything I build.
+        </p>
+      </header>
+
+      <section class="space-y-3.5">
+        <h2 class="font-editorial text-xl sm:text-[22px] font-semibold text-primary tracking-tight">
+          Rules belong in code, not prompts
+        </h2>
+        <p class="font-editorial text-[16px] sm:text-[17px] text-primary/90 leading-[1.75]">
+          A prompt that says "don't do X" is a request. A check that throws the output away when it does X is a rule. In <span class="font-mono-code text-[14px] text-accent-ink">Kural Seyali</span>, Gemini transcribes and extracts bilingual WhatsApp voice notes, but strict schema validation enforces the output contract so malformed responses fail loudly rather than silently corrupting job cards — while MessageSid deduplication guarantees idempotency. <span class="font-mono-code text-[14px] text-accent-ink">Kai Voss</span> runs a regex word-boundary AI-context anchor check and a normalized 0–100 conviction bar before anything gets published, backed by a 3-tier provider fallback so the loop never stalls. <span class="font-mono-code text-[14px] text-accent-ink">Smart Junction Digital Twin</span> pairs a RandomForest congestion predictor with a closed-loop Python TraCI signal controller inside SUMO. Models are good at the work. They shouldn't be the last line of defense.
+        </p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="font-editorial text-xl sm:text-[22px] font-semibold text-primary tracking-tight">
+          What I hand off
+        </h2>
+        <ul class="font-editorial text-[16px] sm:text-[17px] text-primary/90 leading-[1.75] space-y-2.5 pl-5 list-disc marker:text-zinc-500">
+          <li>Scaffolding, boilerplate, and the fifth version of a form or REST endpoint I've already built four times.</li>
+          <li>First drafts of tests, schema validators, data cleaning scripts, and docs, which I then read and verify line by line.</li>
+          <li>Searching unfamiliar codebases, webhooks, and API docs to find where to start faster.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="font-editorial text-xl sm:text-[22px] font-semibold text-primary tracking-tight">
+          What I keep
+        </h2>
+        <ul class="font-editorial text-[16px] sm:text-[17px] text-primary/90 leading-[1.75] space-y-2.5 pl-5 list-disc marker:text-zinc-500">
+          <li>Learning fundamentals and smart logic over raw syntax. If I can't trace or fix it without help, I don't ship it yet.</li>
+          <li>Decisions about system architecture, RAG retrieval pipelines, guardrails, what to build, and what to cut.</li>
+          <li>Anything I'd have to defend in an interview, a hackathon demo, or an end-to-end production postmortem.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="font-editorial text-xl sm:text-[22px] font-semibold text-primary tracking-tight">
+          Tools
+        </h2>
+        <p class="font-editorial text-[16px] sm:text-[17px] text-primary/90 leading-[1.75]">
+          Claude API and Google Gemini API for most agentic and multimodal building, Groq where low-latency inference matters, LangGraph and CrewAI for multi-agent planning and execution, ChromaDB and Pinecone for vector search and RAG pipelines, and Python, TypeScript, React, and FastAPI to enforce the logic around them.
+        </p>
+      </section>
+
+      <div class="pt-4 hairline-t flex items-center justify-between font-mono-code text-xs">
+        <button id="back-home-btn" type="button" class="underline-link text-secondary">
+          ← back to ~/ponvasanth
+        </button>
+        <a href="mailto:vasann2005@gmail.com" class="text-muted hover:text-accent transition-colors">
+          vasann2005@gmail.com
+        </a>
+      </div>
+    </article>
+
+    <!-- FOOTER -->
+    <footer class="mt-20 pt-8 hairline-t space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <p class="font-mono-code text-xs text-secondary">
+          Type <span class="kbd-chip font-mono-code">help</span> anywhere on this page.
+        </p>
+        <button id="open-terminal-btn" type="button" class="font-mono-code text-xs text-accent hover:underline">
+          [open terminal]
+        </button>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-2 font-mono-code text-xs text-secondary">
+        <a href="mailto:vasann2005@gmail.com" class="hover:text-primary transition-colors">email</a>
+        <button id="copy-phone-footer-btn" type="button" class="hover:text-primary transition-colors">+91-7305842161</button>
+        <a href="https://github.com/VasanthTokens" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">github</a>
+        <a href="https://linkedin.com/in/vasanth-s-2708v" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">linkedin</a>
+        <button id="footer-ai-btn" type="button" class="hover:text-primary transition-colors">how i use ai</button>
+      </div>
+
+      <div class="font-mono-code text-xs text-muted">
+        EOF. Built in Chennai.
+      </div>
+    </footer>
+  </main>
+
+  <!-- INTERACTIVE TERMINAL MODAL -->
+  <div id="terminal-modal" class="hidden fixed inset-0 z-50 terminal-backdrop flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="Interactive Portfolio Terminal">
+    <div class="terminal-window w-full max-w-[640px] rounded-lg overflow-hidden flex flex-col max-h-[82vh]">
+      <div class="px-4 py-2.5 flex items-center justify-between border-b border-zinc-800 bg-zinc-950">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-zinc-700"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-zinc-700"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-zinc-700"></span>
+          <span class="font-mono-code text-xs text-zinc-400 ml-2">ponvasanth@chennai: ~</span>
+        </div>
+        <button id="close-terminal-btn" type="button" class="font-mono-code text-xs text-zinc-400 hover:text-zinc-100 px-1.5 py-0.5">
+          [esc]
+        </button>
+      </div>
+
+      <div id="terminal-output" class="term-scroll p-4 font-mono-code text-xs leading-relaxed overflow-y-auto space-y-2.5 flex-1 min-h-[260px]"></div>
+
+      <form id="terminal-form" class="px-4 py-3 border-t border-zinc-800 bg-zinc-950 flex items-center gap-2 font-mono-code text-xs">
+        <span class="text-emerald-400 select-none">~/ponvasanth $</span>
+        <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="type a command (help, whoami, projects, skills, certs, ai, contact...)" class="flex-1 bg-transparent text-zinc-100 placeholder-zinc-600 focus:outline-none" />
+      </form>
+    </div>
+  </div>
+
+  <!-- NON-BLOCKING TOAST -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 px-3.5 py-2 rounded-md font-mono-code text-xs text-white shadow-lg pointer-events-none opacity-0 translate-y-2 transition-all duration-200" style="background-color: var(--toast-bg); border: 1px solid var(--border-strong);" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
